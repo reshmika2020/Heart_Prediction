@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+
+<div class="logo">
+    ❤️ Heart Prediction
+</div>
+
+<div>
+
+    <span>
+        Welcome, {{ username }}
+    </span>
+
+    <a href="/logout" class="logout">
+        Logout
+    </a>
+
+</div>
+
+
+</nav>
+
+<div class="dashboard">
+
+
+<h1>Dashboard</h1>
+
+<p class="dashboard-subtitle">
+    Welcome to your Heart Disease Prediction System
+</p>
+
+
+<div class="dashboard-grid">
+
+
+    <div class="dashboard-card">
+
+        <div class="card-icon">
+            🔍
+        </div>
+
+        <h2>Start Prediction</h2>
+
+        <p>
+            Enter patient health information
+            and get a machine learning prediction.
+        </p>
+
+        <a href="/prediction" class="card-button">
+            Start Prediction
+        </a>
+
+    </div>
+
+
+    <div class="dashboard-card">
+
+        <div class="card-icon">
+            📊
+        </div>
+
+        <h2>View Accuracy</h2>
+
+        <p>
+            View the trained model's accuracy
+            and graphical representation.
+        </p>
+
+        <a href="/accuracy" class="card-button">
+            View Accuracy
+        </a>
+
+    </div>
+
+
+</div>
+
+
+<div class="dashboard-info">
+
+    <h2>Model Accuracy</h2>
+
+    <div class="big-accuracy">
+        {{ accuracy }}%
+    </div>
+
+    <p>
+        Test dataset accuracy
+    </p>
+
+</div>
+
+
+</div>
+
+</body>
+</html>

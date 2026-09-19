@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+
+<div class="logo">
+    ❤️ Heart Prediction
+</div>
+
+<a href="/dashboard">
+    Dashboard
+</a>
+
+
+</nav>
+
+<div class="result-container">
+
+
+<div class="result-card">
+
+    <div class="result-icon">
+        ❤️
+    </div>
+
+    <h1>Prediction Result</h1>
+
+    <h2>
+        {{ result }}
+    </h2>
+
+    <p>
+        {{ message }}
+    </p>
+
+
+    <div class="result-actions">
+
+        <a href="/prediction" class="card-button">
+            New Prediction
+        </a>
+
+        <a href="/dashboard" class="secondary-button">
+            Dashboard
+        </a>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</body>
+</html>

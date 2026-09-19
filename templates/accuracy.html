@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<title>Model Accuracy</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+
+<div class="logo">
+    ❤️ Heart Prediction
+</div>
+
+<div>
+
+    <a href="/dashboard">
+        Dashboard
+    </a>
+
+    <a href="/logout" class="logout">
+        Logout
+    </a>
+
+</div>
+
+
+</nav>
+
+<div class="accuracy-page">
+
+
+<h1>📊 Model Accuracy</h1>
+
+<p>
+    Performance of the trained machine learning model
+</p>
+
+
+<div class="accuracy-main-card">
+
+    <h2>Test Accuracy</h2>
+
+    <div class="accuracy-number">
+        {{ accuracy }}%
+    </div>
+
+
+    <div class="accuracy-bar-container">
+
+        <div
+            class="accuracy-bar"
+            style="width: {{ accuracy }}%;">
+        </div>
+
+    </div>
+
+
+    <p class="accuracy-description">
+
+        The value above represents the accuracy of the
+        trained model on the test dataset.
+
+    </p>
+
+</div>
+
+
+<div class="accuracy-details">
+
+    <div>
+
+        <h3>Model</h3>
+
+        <p>
+            Random Forest Classifier
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h3>Dataset</h3>
+
+        <p>
+            UCI Heart Disease Dataset
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h3>Metric</h3>
+
+        <p>
+            Classification Accuracy
+        </p>
+
+    </div>
+
+</div>
+
+
+<a href="/dashboard" class="secondary-button">
+    ← Back to Dashboard
+</a>
+
+
+</div>
+
+</body>
+</html>
